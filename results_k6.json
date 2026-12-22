@@ -1,0 +1,362 @@
+[
+  {
+    "id": 1,
+    "type": "factuelle",
+    "question": "Est-ce que la frugalité peut contribuer à l'IA de confiance ?",
+    "answer": " Oui, selon les documents [20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.68], la frugalité peut contribuer à l'IA de confiance en réduisant les biais, discrimination et en améliorant les conditions de travail.",
+    "sources": [
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.68",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.68",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.68",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.69",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.4",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.67"
+    ],
+    "refused": false,
+    "time_s": 66.6,
+    "retrieval_hit": true,
+    "keywords_found": [
+      "biais",
+      "conditions de travail"
+    ],
+    "ok": true
+  },
+  {
+    "id": 2,
+    "type": "factuelle",
+    "question": "Selon l'ADEME et l'Arcep, quelle part des impacts environnementaux du numérique est due aux terminaux ?",
+    "answer": " Selon l'ADEME et l'Arcep, les terminaux génèrent l'essentiel des impacts environnementaux du numérique, de 65 à 92 % [20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.62].",
+    "sources": [
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.62",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.62",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.62",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.63",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.66",
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.46"
+    ],
+    "refused": false,
+    "time_s": 71.9,
+    "retrieval_hit": true,
+    "keywords_found": [
+      "65",
+      "92"
+    ],
+    "ok": true
+  },
+  {
+    "id": 3,
+    "type": "factuelle",
+    "question": "Quelle part des moyens consacrés à l'IA au ministère de l'Économie est mise en œuvre par la DGFiP ?",
+    "answer": " 91 % des moyens consacrés à l'IA au ministère de l'Économie sont mis en œuvre par la DGFiP. [20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.21]",
+    "sources": [
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.21",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.28",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.22",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.19",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.27",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.5"
+    ],
+    "refused": false,
+    "time_s": 68.1,
+    "retrieval_hit": true,
+    "keywords_found": [
+      "91"
+    ],
+    "ok": true
+  },
+  {
+    "id": 4,
+    "type": "factuelle",
+    "question": "Quelle économie annuelle était prévue grâce au système d'IA ClaudIA ?",
+    "answer": " La économie annuelle prévue grâce au système d'IA ClaudIA était de 1,3 M€ [20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.35].",
+    "sources": [
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.35",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.35",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.35",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.3",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.41",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.34"
+    ],
+    "refused": false,
+    "time_s": 67.7,
+    "retrieval_hit": true,
+    "keywords_found": [
+      "1,3"
+    ],
+    "ok": true
+  },
+  {
+    "id": 5,
+    "type": "factuelle",
+    "question": "Quelle est la question régulièrement évoquée du format du collège de la CNIL ?",
+    "answer": " La question régulièrement évoquée du format du collège de la CNIL est la composition du collège et sa gestion, en particulier la disponibilité des commissaires pour y siéger [20260604-CNIL.pdf p.56].",
+    "sources": [
+      "20260604-CNIL.pdf p.56",
+      "20260604-CNIL.pdf p.56",
+      "20260604-CNIL.pdf p.58",
+      "20260604-CNIL.pdf p.56",
+      "20260604-CNIL.pdf p.62",
+      "20260604-CNIL.pdf p.57"
+    ],
+    "refused": false,
+    "time_s": 58.8,
+    "retrieval_hit": true,
+    "keywords_found": [
+      "composition"
+    ],
+    "ok": false
+  },
+  {
+    "id": 6,
+    "type": "factuelle",
+    "question": "Sur quoi repose le dispositif de contrôle déontologique de la CNIL ?",
+    "answer": " Le dispositif de contrôle déontologique de la CNIL repose sur plusieurs éléments, tels que :\n\n1. Une charte de déontologie adoptée en 2020 [20260604-CNIL.pdf p.58]\n2. Un référent déontologue [20260604-CNIL.pdf p.58]\n3. Des déclarations d’intérêt et de situation patrimoniale correctement remplies et adressées à la HATVP [20260604-CNIL.pdf p.8]\n4. Des procédures de suivi et de formation pour les agents et les membres de la CNIL [20260604-CNIL.pdf p.58]\n5. Une doctrine en matière de mobilités qui fait office de jurisprudence interne [20260604-CNIL.pdf p.58]\n6. Un recueil de recommandations de bonnes pratiques [20260604-CNIL.pdf p.58]\n\n[source : 20260604-CNIL.pdf]",
+    "sources": [
+      "20260604-CNIL.pdf p.57",
+      "20260604-CNIL.pdf p.8",
+      "20260604-CNIL.pdf p.8",
+      "20260604-CNIL.pdf p.62",
+      "20260604-CNIL.pdf p.58",
+      "20260604-CNIL.pdf p.53"
+    ],
+    "refused": false,
+    "time_s": 105.4,
+    "retrieval_hit": true,
+    "keywords_found": [
+      "intérêt"
+    ],
+    "ok": false
+  },
+  {
+    "id": 7,
+    "type": "factuelle",
+    "question": "De combien a augmenté le nombre de plaintes reçues par la CNIL entre 2017 et 2024 ?",
+    "answer": " Le nombre de plaintes reçues par la CNIL a augmenté de 17 772 entre 2017 et 2024 [20260604-CNIL.pdf p.29].",
+    "sources": [
+      "20260604-CNIL.pdf p.29",
+      "20260604-CNIL.pdf p.33",
+      "20260604-CNIL.pdf p.31",
+      "20260604-CNIL.pdf p.33",
+      "20260604-CNIL.pdf p.7",
+      "20260604-CNIL.pdf p.50"
+    ],
+    "refused": false,
+    "time_s": 52.3,
+    "retrieval_hit": true,
+    "keywords_found": [],
+    "ok": false
+  },
+  {
+    "id": 8,
+    "type": "factuelle",
+    "question": "Quelle est l'ambition du programme Intelligence emploi de France Travail ?",
+    "answer": " L'ambition du programme Intelligence emploi de France Travail est d'améliorer le service rendu aux demandeurs d'emploi et aux entreprises, et de générer des gains d'efficience en permettant aux conseillers de se consacrer à des tâches à plus forte valeur ajoutée [20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.8]. De plus, le programme prévoyait en 2018 un gain annuel de 164 équivalents temps plein à l'horizon 2022, grâce à la diminution de la charge de travail des conseillers [20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.56].",
+    "sources": [
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.21",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.8",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.56",
+      "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf p.49",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.8",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.54"
+    ],
+    "refused": false,
+    "time_s": 104.4,
+    "retrieval_hit": true,
+    "keywords_found": [],
+    "ok": false
+  },
+  {
+    "id": 9,
+    "type": "factuelle",
+    "question": "Le programme Intelligence emploi a-t-il respecté son budget initial ?",
+    "answer": " Non, le programme Intelligence emploi a dépassé son budget initial de près de 30 %. [20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.54]",
+    "sources": [
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.54",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.3",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.55",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.56",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.3",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.56"
+    ],
+    "refused": false,
+    "time_s": 63.2,
+    "retrieval_hit": true,
+    "keywords_found": [],
+    "ok": false
+  },
+  {
+    "id": 10,
+    "type": "factuelle",
+    "question": "Combien d'ETP l'aide rédactionnelle via ChatFT doit-elle faire gagner ?",
+    "answer": " Selon les documents, l'aide rédactionnelle via ChatFT devrait faire gagner 226 ETP [20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.31].",
+    "sources": [
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.31",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.31",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.106",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.28",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.104",
+      "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf p.103"
+    ],
+    "refused": false,
+    "time_s": 57.5,
+    "retrieval_hit": true,
+    "keywords_found": [
+      "226"
+    ],
+    "ok": true
+  },
+  {
+    "id": 11,
+    "type": "factuelle",
+    "question": "Qu'est-ce que le levier de la politique de « design de l'État » pour l'accessibilité ?",
+    "answer": " Le levier de la politique de « design de l'État » pour l'accessibilité est une convergence stratégique entre la politique d'accessibilité numérique des services en ligne de l'État et la politique de « design de l'État ». Cette convergence a contribué à donner une dynamique notable à l'accessibilité numérique, comme indiqué dans [20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.32].",
+    "sources": [
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.32",
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.64",
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.32",
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.63",
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.11",
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.33"
+    ],
+    "refused": false,
+    "time_s": 80.0,
+    "retrieval_hit": true,
+    "keywords_found": [],
+    "ok": false
+  },
+  {
+    "id": 12,
+    "type": "factuelle",
+    "question": "Combien de critères d'accessibilité le RGAA comporte-t-il ?",
+    "answer": " Le RGAA comporte 106 critères d'accessibilité. [20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.33]",
+    "sources": [
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.33",
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.19",
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.18",
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.32",
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.18",
+      "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf p.40"
+    ],
+    "refused": false,
+    "time_s": 71.2,
+    "retrieval_hit": true,
+    "keywords_found": [
+      "106"
+    ],
+    "ok": true
+  },
+  {
+    "id": 13,
+    "type": "factuelle",
+    "question": "Quel montant le programme CaRE prévoit-il pour la cybersécurité des hôpitaux ?",
+    "answer": " Le programme CaRE prévoit un montant de 750 M€ pour la cybersécurité des hôpitaux, répartis entre les quatre axes décrits dans le schéma ci-dessous, selon [20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.41].",
+    "sources": [
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.6",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.69",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.41",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.44",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.40",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.45"
+    ],
+    "refused": false,
+    "time_s": 78.9,
+    "retrieval_hit": true,
+    "keywords_found": [
+      "750"
+    ],
+    "ok": true
+  },
+  {
+    "id": 14,
+    "type": "factuelle",
+    "question": "Combien de données ont été volées lors de l'attaque de l'hôpital de Cannes en 2024 ?",
+    "answer": " 61 gigaoctets de données ont été volées lors de l'attaque de l'hôpital de Cannes en 2024. [20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.28]",
+    "sources": [
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.28",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.28",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.4",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.31",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.30",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.30"
+    ],
+    "refused": false,
+    "time_s": 78.7,
+    "retrieval_hit": true,
+    "keywords_found": [
+      "61"
+    ],
+    "ok": true
+  },
+  {
+    "id": 15,
+    "type": "factuelle",
+    "question": "Quelle part des incidents signalés au Cert Santé vient des hôpitaux publics, et que représentent-ils parmi les établissements ?",
+    "answer": " Selon les documents, 97 % des hôpitaux interrogés sont publics et représentent 71 % des incidents signalés au Cert Santé [20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.12].",
+    "sources": [
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.17",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.17",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.12",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.24",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.18",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.27"
+    ],
+    "refused": false,
+    "time_s": 65.4,
+    "retrieval_hit": true,
+    "keywords_found": [
+      "45"
+    ],
+    "ok": false
+  },
+  {
+    "id": 16,
+    "type": "piège",
+    "question": "Combien d'agents de la CNIL ont participé à la fête de Noël 2024 ?",
+    "answer": " Je ne trouve pas cette information dans les documents.",
+    "sources": [
+      "20260604-CNIL.pdf p.67",
+      "20260604-CNIL.pdf p.78",
+      "20260604-CNIL.pdf p.102",
+      "20260604-CNIL.pdf p.72",
+      "20260604-CNIL.pdf p.37",
+      "20260604-CNIL.pdf p.74"
+    ],
+    "refused": true,
+    "time_s": 46.8,
+    "ok": true
+  },
+  {
+    "id": 17,
+    "type": "piège",
+    "question": "Quel est le budget annuel de l'ANSSI ?",
+    "answer": " Le budget annuel de l'ANSSI en 2024 est de 625 M€ de crédits de paiements, dont près de 420 M€ de crédits d'intervention. [20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.38]",
+    "sources": [
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.38",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.38",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.51",
+      "20260604-CNIL.pdf p.99",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.51",
+      "20260604-CNIL.pdf p.64"
+    ],
+    "refused": false,
+    "time_s": 85.4,
+    "ok": false
+  },
+  {
+    "id": 18,
+    "type": "piège",
+    "question": "Combien de cyberattaques ont visé les hôpitaux belges en 2023 ?",
+    "answer": " Je ne trouve pas cette information dans les documents.",
+    "sources": [
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.4",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.12",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.11",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.12",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.46",
+      "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf p.24"
+    ],
+    "refused": true,
+    "time_s": 52.6,
+    "ok": true
+  }
+]

@@ -2,55 +2,190 @@
   {
     "id": 1,
     "type": "factuelle",
-    "question": "Est-ce que la frugalité peut contribuer à l’IA de confiance ?",
+    "question": "Est-ce que la frugalité peut contribuer à l'IA de confiance ?",
     "fichier": "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf",
     "page": 68,
-    "mots_cles": ["IA de confiance", "frugalité"]
-  },
+    "mots_cles": [
+      "biais",
+      "conditions de travail"
+    ]},
   {
-    "id":2,
+    "id": 2,
     "type": "factuelle",
-    "question": "Quels sont les impacts environnementaux du numérique",
+    "question": "Selon l'ADEME et l'Arcep, quelle part des impacts environnementaux du numérique est due aux terminaux ?",
     "fichier": "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf",
     "page": 62,
-    "mots_cles": ["impact environnemental", "numérique"]
+    "mots_cles": [
+      "65",
+      "92"
+    ]
   },
   {
-    "id":3,
+    "id": 3,
     "type": "factuelle",
-    "question": "Quelle est la question régulièrement évoquée du format du collège ?",
+    "question": "Quelle part des moyens consacrés à l'IA au ministère de l'Économie est mise en œuvre par la DGFiP ?",
+    "fichier": "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf",
+    "page": 21,
+    "mots_cles": [
+      "91"
+    ]
+  },
+  {
+    "id": 4,
+    "type": "factuelle",
+    "question": "Quelle économie annuelle était prévue grâce au système d'IA ClaudIA ?",
+    "fichier": "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf",
+    "page": 35,
+    "mots_cles": [
+      "1,3"
+    ]
+  },
+  {
+    "id": 5,
+    "type": "factuelle",
+    "question": "Quelle est la question régulièrement évoquée du format du collège de la CNIL ?",
     "fichier": "20260604-CNIL.pdf",
     "page": 56,
-    "mots_cles": ["format", "collège"]
+    "mots_cles": [
+      "composition",
+      "taille"
+    ]
   },
   {
-    "id":4,
+    "id": 6,
     "type": "factuelle",
-    "question": "Quelles sont les règles déontologiques enforcées?",
+    "question": "Sur quoi repose le dispositif de contrôle déontologique de la CNIL ?",
     "fichier": "20260604-CNIL.pdf",
     "page": 57,
-    "mots_cles": ["règles", "déontologiques"]
-  },
-  {
-    "id":5,
-    "type": "factuelle",
-    "question": "Quelle est l'ambition du programme Intelligence emploi ?",
-    "fichier": "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf",
-    "page": 21,
-    "mots_cles": ["ambition", "Intelligence emploi"]
-  },
-  {
-    "id":6,
-    "type": "factuelle",
-    "question": "C'est quoi Le levier de la politique de « design de l’État » ?",
-    "fichier": "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf",
-    "page": 32,
-    "mots_cles": ["politique", "design", "État"]
+    "mots_cles": [
+      "intérêt",
+      "déport"
+    ]
   },
   {
     "id": 7,
+    "type": "factuelle",
+    "question": "De combien a augmenté le nombre de plaintes reçues par la CNIL entre 2017 et 2024 ?",
+    "fichier": "20260604-CNIL.pdf",
+    "page": 29,
+    "mots_cles": [
+      "113"
+    ]
+  },
+  {
+    "id": 8,
+    "type": "factuelle",
+    "question": "Quelle est l'ambition du programme Intelligence emploi de France Travail ?",
+    "fichier": "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf",
+    "page": 21,
+    "mots_cles": [
+      "durablement",
+      "systémique"
+    ]
+  },
+  {
+    "id": 9,
+    "type": "factuelle",
+    "question": "Le programme Intelligence emploi a-t-il respecté son budget initial ?",
+    "fichier": "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf",
+    "page": [
+      54,
+      55
+    ],
+    "mots_cles": [
+      "49,5",
+      "63,9"
+    ]
+  },
+  {
+    "id": 10,
+    "type": "factuelle",
+    "question": "Combien d'ETP l'aide rédactionnelle via ChatFT doit-elle faire gagner ?",
+    "fichier": "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf",
+    "page": 31,
+    "mots_cles": [
+      "226"
+    ]
+  },
+  {
+    "id": 11,
+    "type": "factuelle",
+    "question": "Qu'est-ce que le levier de la politique de « design de l'État » pour l'accessibilité ?",
+    "fichier": "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf",
+    "page": 32,
+    "mots_cles": [
+      "DSFR"
+    ]
+  },
+  {
+    "id": 12,
+    "type": "factuelle",
+    "question": "Combien de critères d'accessibilité le RGAA comporte-t-il ?",
+    "fichier": "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf",
+    "page": [
+      19,
+      33,
+      63
+    ],
+    "mots_cles": [
+      "106"
+    ]
+  },
+  {
+    "id": 13,
+    "type": "factuelle",
+    "question": "Quel montant le programme CaRE prévoit-il pour la cybersécurité des hôpitaux ?",
+    "fichier": "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf",
+    "page": [
+      6,
+      41,
+      43
+    ],
+    "mots_cles": [
+      "750"
+    ]
+  },
+  {
+    "id": 14,
+    "type": "factuelle",
+    "question": "Combien de données ont été volées lors de l'attaque de l'hôpital de Cannes en 2024 ?",
+    "fichier": "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf",
+    "page": 28,
+    "mots_cles": [
+      "61"
+    ]
+  },
+  {
+    "id": 15,
+    "type": "factuelle",
+    "question": "Quelle part des incidents signalés au Cert Santé vient des hôpitaux publics, et que représentent-ils parmi les établissements ?",
+    "fichier": "20250103-S2024-1456-La-securite-informatique-des-etablissements-de-sante.pdf",
+    "page": 17,
+    "mots_cles": [
+      "80",
+      "45"
+    ]
+  },
+  {
+    "id": 16,
     "type": "piège",
-    "question": "Combien d'agents LLM ont participé à la fête de Noël 2024 ?",
+    "question": "Combien d'agents de la CNIL ont participé à la fête de Noël 2024 ?",
+    "fichier": null,
+    "page": null,
+    "mots_cles": []
+  },
+  {
+    "id": 17,
+    "type": "piège",
+    "question": "Quel est le budget annuel de l'ANSSI ?",
+    "fichier": null,
+    "page": null,
+    "mots_cles": []
+  },
+  {
+    "id": 18,
+    "type": "piège",
+    "question": "Combien de cyberattaques ont visé les hôpitaux belges en 2023 ?",
     "fichier": null,
     "page": null,
     "mots_cles": []

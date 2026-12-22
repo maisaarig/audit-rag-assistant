@@ -31,6 +31,7 @@ https://www.ccomptes.fr/fr/publications/la-securite-informatique-des-etablisseme
 L’intelligence artificielle dans les politiques publiques : l’exemple du ministère de l’économie et des finances (22.10.2024):
 https://www.ccomptes.fr/fr/publications/lintelligence-artificielle-dans-les-politiques-publiques-lexemple-du-ministere-de
 
-
+# Initial Evaluation: retrieval, accuracy and hallucination control
+Evaluated on 18 questions (15 factual, 3 out-of-scope): 100% retrieval hit rate, 11/15 correct answers under strict keyword matching (~12/15 after manual review), 3/3 out-of-scope questions refused at k=4. Increasing context to k=6 reduced accuracy to 8/15 and caused a hallucination (ANS vs ANSSI budget confusion), illustrating the precision/noise trade-off.
 
 
