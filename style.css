@@ -1,0 +1,63 @@
+
+/* ---------- Streamlit chrome ---------- */
+#MainMenu, footer, [data-testid="stHeader"], [data-testid="stToolbar"] { display: none; }
+
+/* ---------- Page + default text ---------- */
+.stApp { background: #f5f6f7 !important; font-family: "72", "Segoe UI", Arial, sans-serif; }
+.stApp, .stApp p, .stApp span, .stApp li, .stApp div,
+.stApp h1, .stApp h2, .stApp h3 { color: #1d2d3e; }
+.block-container { padding-top: 5rem; max-width: 1100px; }
+.stApp [data-testid="stCaptionContainer"],
+.stApp [data-testid="stCaptionContainer"] p { color: #556b82 !important; }
+
+/* ---------- Top shell bar ---------- */
+.stApp .shellbar {
+  position: fixed; top: 0; left: 0; right: 0; height: 48px; z-index: 1000;
+  background: #354a5f; color: #fff;
+  display: flex; align-items: center; padding: 0 1.5rem;
+  font-size: 15px; font-weight: 600;
+}
+.stApp .shellbar span { color: #fff; font-weight: 400; opacity: .75; margin-left: .75rem; }
+
+/* ---------- KPI tiles ---------- */
+[data-testid="stMetric"] {
+  background: #fff; border: 1px solid #e5e5e5; border-radius: 12px;
+  padding: 1rem 1.25rem; box-shadow: 0 1px 3px rgba(0, 0, 0, .06);
+}
+.stApp [data-testid="stMetricLabel"] p { color: #556b82; font-size: .85rem; }
+.stApp [data-testid="stMetricValue"],
+.stApp [data-testid="stMetricValue"] div { color: #0a6ed1; font-size: 2rem; }
+
+/* ---------- Cards: search form + answer ---------- */
+[data-testid="stForm"],
+[data-testid="stVerticalBlockBorderWrapper"] {
+  background: #fff !important; border: 1px solid #e5e5e5 !important; border-radius: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .06);
+}
+.stApp label p { color: #556b82; font-size: .85rem; }
+
+/* ---------- Inputs (text box + k selector) ---------- */
+.stApp [data-testid="stTextInput"] div,
+.stApp [data-baseweb="select"] > div {
+  background: #fff !important; border-color: #89919a !important; border-radius: 8px !important;
+}
+.stApp [data-testid="stTextInput"] input {
+  background: #fff !important; color: #1d2d3e !important; caret-color: #1d2d3e;
+}
+.stApp [data-testid="stTextInput"] input::placeholder { color: #89919a !important; }
+.stApp [data-baseweb="select"] svg { fill: #1d2d3e; }
+
+/* Dropdown list of the k selector */
+[data-baseweb="popover"] ul, [data-baseweb="popover"] li { background: #fff !important; color: #1d2d3e !important; }
+[data-baseweb="popover"] li:hover { background: #eaf3fc !important; }
+
+/* ---------- Primary button ---------- */
+.stApp [data-testid="stFormSubmitButton"] button {
+  background: #0a6ed1; border: none; border-radius: 8px; padding: .4rem 1.25rem;
+}
+.stApp [data-testid="stFormSubmitButton"] button p { color: #fff; }
+.stApp [data-testid="stFormSubmitButton"] button:hover { background: #0854a0; }
+
+/* ---------- Sources ---------- */
+[data-testid="stExpander"] details { background: #fff !important; border: 1px solid #e5e5e5 !important; border-radius: 8px; }
+.stApp [data-testid="stExpander"] summary:hover p { color: #0a6ed1; }
