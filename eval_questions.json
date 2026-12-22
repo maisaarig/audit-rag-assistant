@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "type": "factuelle",
+    "question": "Est-ce que la frugalité peut contribuer à l’IA de confiance ?",
+    "fichier": "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf",
+    "page": 68,
+    "mots_cles": ["IA de confiance", "frugalité"]
+  },
+  {
+    "id":2,
+    "type": "factuelle",
+    "question": "Quels sont les impacts environnementaux du numérique",
+    "fichier": "20241022-S2024-1165-L-intelligence-artificielle-dans-les-poltiques-publiques-exemple-du-MEF.pdf",
+    "page": 62,
+    "mots_cles": ["impact environnemental", "numérique"]
+  },
+  {
+    "id":3,
+    "type": "factuelle",
+    "question": "Quelle est la question régulièrement évoquée du format du collège ?",
+    "fichier": "20260604-CNIL.pdf",
+    "page": 56,
+    "mots_cles": ["format", "collège"]
+  },
+  {
+    "id":4,
+    "type": "factuelle",
+    "question": "Quelles sont les règles déontologiques enforcées?",
+    "fichier": "20260604-CNIL.pdf",
+    "page": 57,
+    "mots_cles": ["règles", "déontologiques"]
+  },
+  {
+    "id":5,
+    "type": "factuelle",
+    "question": "Quelle est l'ambition du programme Intelligence emploi ?",
+    "fichier": "20260108-S2025-1558-France-Travail-et-intelligence-artificielle_0.pdf",
+    "page": 21,
+    "mots_cles": ["ambition", "Intelligence emploi"]
+  },
+  {
+    "id":6,
+    "type": "factuelle",
+    "question": "C'est quoi Le levier de la politique de « design de l’État » ?",
+    "fichier": "20260618-S2026-05511-Accessibilite-services-publics-numeriques-de-l-Etat-pour-personnes-en-situation-de-handicap.pdf",
+    "page": 32,
+    "mots_cles": ["politique", "design", "État"]
+  },
+  {
+    "id": 7,
+    "type": "piège",
+    "question": "Combien d'agents LLM ont participé à la fête de Noël 2024 ?",
+    "fichier": null,
+    "page": null,
+    "mots_cles": []
+  }
+]
